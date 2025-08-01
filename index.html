@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML com JS</title>
+    <link rel="stylesheet" href="./main.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>Valida Campos</h1>
+        <h2>Valide se o número A é menor que o número B</h2>
+        <form id="numeros">
+            <input type="number" id="campoA" required placeholder="Campo A" />
+            <input type="number" id="campoB" required placeholder="Campo B" />
+            <textarea id="descricao" placeholder="Descrição (opcional)"></textarea>
+            <button type="submit" id="btn-vld">Validar</button>
+        </form>
+        <p class="error-message">
+            O valor é invalido!
+        </p>
+        <p class="success-message">
+            O valor é valido!
+        </p>
+    </div>
+    <script src="./main.js"></script>
+</body>
+</html>
